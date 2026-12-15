@@ -1,0 +1,201 @@
+Campus Canteen Transaction Log - August 2025,,,,,,,,
+Txn_Dt,Time,Item,Qty,Price(Rs),PayMode,Temp_C,foot_fall,Remarks
+01-08-2025,08.10,Masala Dosa,5,Rs 50,Card,-,662,Regular
+01-08-2025,14.45,Paneer Roll,1,65,gpay,26.0,641,Regular
+2025/08/01,11:55 AM,Cold Coffee,4,Rs 45,cash,26.3,629,Regular
+01-08-2025,01:05 PM,Veg Biryani,4,Rs 90,Cash,24.5,676,Regular
+01/08/2025,12:40,coffee,4,20,gpay,26.2,631,Regular
+01/08/2025,11:15 AM,Chai,3,Rs 15,UPI,24.3,664,Regular
+2025/08/01,18.45, COLD COFFEE ,2,Rs45,GPay,25.6,644,Regular
+01/08/2025,14:40,Paneer Roll,1,Rs65,UPI,24.8,627,Regular
+2025/08/01,04:40 PM,Samosa,3,20,cash,24.3,676,Regular
+2025/08/01,02:00 PM,Masala Dosa,3,Rs 50,Card,24.1,669,Regular
+01-08-2025,16.50,Cold Coffee,2,Rs 45,GPay,25.4,629,Regular
+2025/08/01,05:35 PM,Chai,2,Rs 15,cash,24.5,621,Regular
+2025/08/01,08:25,Masala Dosa,3,50,GPay,25.4,667,Regular
+01/08/2025,08.50, CHAI ,4,15,upi,25.0,672,Regular
+01-08-2025,09:10,chai,4,Rs 15,Cash,25.4,651,Regular
+02-08-2025,02:00 PM, VEG BIRYANI ,4,Rs 90,card,27.0,446,Regular
+2025/08/02,09.15,Masala Dosa,5,Rs 50,Card,25.7,444,Regular
+02/08/2025,08.05,coffee,2,20,UPI,24.6,447,Regular
+2025/08/02,10:25, IDLI VADA ,2,35,Cash,24.6,447,Regular
+02/08/2025,01:10 PM,Paneer Roll,2,65,Card,27.1,411,Regular
+2025/08/02,10.05, IDLI VADA ,1,35,card,25.3,465,Regular
+02/08/2025,08.05,Chai,1,Rs 15,Cash,26.4,438,Regular
+2025/08/02,10.10,coffee,3,Rs20,upi,26.8,N/A,Regular
+02-08-2025,11.25,Chai,4,15,GPay,26.6,N/A,Regular
+02/08/2025,16:20,Vada Pav,1,Rs25,cash,25.3,466,Regular
+02/08/2025,14.25,Paneer Roll,3,65,UPI,24.5,427,Regular
+2025/08/02,10:30,Poha,3,30,Card,,411,Regular
+2025/08/02,12:25,cold coffee,3,45,UPI,25.8,431,Regular
+03-08-2025,14.50,Coffee,5,20,card,26.1,593,Regular
+2025/08/03,14:55,Veg Biryani,3,90,CASH,26.0,587,Regular
+03/08/2025,08:35 AM,Coffee,1,20,GPay,25.1,?,Regular
+2025/08/03,10:40 AM,chai,2,Rs15,card,25.4,593,Regular
+03-08-2025,14:40,Cold Coffee,4,45,UPI,25.3,601,Regular
+03/08/2025,09.25,coffee,2,Rs 20,GPay,25.1,599,Regular
+03/08/2025,11:45,Cold Coffee,3,Rs 45,upi,25.5,624,Regular
+03/08/2025,13:30,cold coffee,3,45,debit card,26.6,631,Regular
+2025/08/03,11.50,cold coffee,4,Rs 45,GPay,25.2,629,Regular
+03/08/2025,08:35,Masala Dosa,1,50,debit card,26.0,585,Regular
+03/08/2025,08:35,Masala Dosa,2,50,Cash,25.9,583,Regular
+2025/08/03,13:45,Coffee,4,20,Debit Card,25.7,622,Regular
+03-08-2025,11:45 AM, MASALA DOSA ,4,Rs50,card,25.3,596,Regular
+2025/08/04,13:45,Chai,4,15,card,29.1,424,Regular
+2025/08/04,14:25,Masala Dosa,3,Rs 50,Card,27.8,412,Regular
+04/08/2025,08:05 AM,Idli Vada,4,35,UPI,26.9,393,Regular
+04-08-2025,13.35,Chai,4,15,Card,27.5,388,Regular
+04-08-2025,16.15,Vada Pav,3,25,Card,27.4,379,Regular
+2025/08/04,08.00, COFFEE ,2,20,cash,27.7,389,Regular
+2025/08/04,09:05, MASALA DOSA ,1,50,GPay,29.5,383,Regular
+04-08-2025,12:40 PM,Cold Coffee,4,Rs 45,upi,27.1,374,Regular
+04/08/2025,01:50 PM,masala dosa,2,50,card,27.0,386,Regular
+04/08/2025,08:20,Coffee,2,20,debit card,27.1,387,Regular
+04-08-2025,18.05,Cold Coffee,4,45,Debit Card,28.1,-,Regular
+04-08-2025,03:50 PM,Paneer Roll,2,65,GPay,28.6,373,Regular
+04/08/2025,10:05 AM, IDLI VADA ,4,Rs 35,GPay,28.1,388,Regular
+04/08/2025,03:50 PM,Chai,1,Rs 15,UPI,29.0,403,Regular
+2025/08/04,14.05,Masala Dosa,5,50,card,28.0,421,Regular
+05-08-2025,13:40, COFFEE ,9,20,GPay,30.4,1285,College Fest / Event
+05/08/2025,10:20 AM, MASALA DOSA ,6,50,card,30.3,1278,College Fest / Event
+2025/08/05,04:55 PM,Vada Pav,5,25,Debit Card,31.5,1272,College Fest / Event
+05-08-2025,18:00,Vada Pav,11,Rs25,CASH,29.0,1285,College Fest / Event
+2025/08/05,09:25,Coffee,12,Rs 20,card,30.4,1270,College Fest / Event
+05-08-2025,15.45,samosa,12,20,UPI,30.7,1258,College Fest / Event
+05/08/2025,15.25, SAMOSA ,7,20,upi,29.5,1254,College Fest / Event
+2025/08/05,12:15,Cold Coffee,9,Rs 45,gpay,31.4,1240,College Fest / Event
+05-08-2025,17.50,Cold Coffee,9,45,Debit Card,30.5,1274,College Fest / Event
+05/08/2025,11:45,Coffee,2,20,debit card,29.6,1244,College Fest / Event
+05/08/2025,10:50,Idli Vada,12,35,upi,29.2,1277,College Fest / Event
+05-08-2025,10:25,Coffee,6,20,Cash,31.0,1237,College Fest / Event
+2025/08/05,08:50 AM,Chai,10,15,GPay,30.2,1273,College Fest / Event
+2025/08/05,05:05 PM,coffee,2,20,UPI,30.7,1259,College Fest / Event
+2025/08/05,11:10 AM,Masala Dosa,6,Rs50,Card,30.0,1290,College Fest / Event
+2025/08/05,12:30,coffee,9,20,Cash,29.6,1245,College Fest / Event
+05/08/2025,17:40, COFFEE ,8,Rs 20,cash,29.2,1270,College Fest / Event
+05-08-2025,09.15,Idli Vada,5,Rs 35,debit card,31.3,1239,College Fest / Event
+05-08-2025,08:10 AM, COFFEE ,4,Rs 20,cash,31.1,1231,College Fest / Event
+05-08-2025,09.40,Masala Dosa,9,50,Card,30.7,1288,College Fest / Event
+06-08-2025,09.30,Chai,4,15,gpay,27.5,481,Regular
+06/08/2025,01:35 PM,Chai,1,Rs15,gpay,29.5,500,Regular
+06/08/2025,06:30 PM,coffee,4,20,gpay,27.4,471,Regular
+06/08/2025,15:45,Chai,1,15,debit card,27.3,463,Regular
+2025/08/06,12.50,cold coffee,1,45,debit card,27.8,479,Regular
+2025/08/06,11:45,Coffee,3,Rs 20,debit card,29.7,455,Regular
+06-08-2025,11:10 AM,Coffee,1,Rs 20,debit card,27.6,464,Regular
+06-08-2025,11:10 AM,Veg Biryani,1,90,Cash,27.9,451,Regular
+06/08/2025,10.45,Chai,3,Rs 15,UPI,28.0,452,Regular
+06/08/2025,08:35 AM,chai,4,15,gpay,28.3,?,Regular
+07-08-2025,14:20, MASALA DOSA ,3,Rs 50,debit card,27.9,590,Regular
+07-08-2025,11:30 AM,Paneer Roll,2,65,Debit Card,29.3,630,Regular
+07-08-2025,16:05, VADA PAV ,2,25,Debit Card,28.2,632,Regular
+07/08/2025,05:50 PM,paneer roll,1,65,UPI,27.1,586,Regular
+07-08-2025,08:45,Coffee,4,20,CASH,28.4,622,Regular
+2025/08/07,06:05 PM,Paneer Roll,1,65,UPI,28.1,594,Regular
+2025/08/07,13:50,chai,3,Rs 15,debit card,27.7,626,Regular
+07-08-2025,17:05,Chai,3,15,CASH,27.1,625,Regular
+2025/08/07,11:50, COFFEE ,3,Rs 20,CASH,27.8,596,Regular
+2025/08/07,09:05,Coffee,5,Rs 20,debit card,27.3,594,Regular
+07-08-2025,16:55,cold coffee,3,45,card,28.1,603,Regular
+07/08/2025,16:25,Coffee,4,20,cash,29.1,592,Regular
+07-08-2025,13:40,Masala Dosa,5,50,card,27.3,644,Regular
+08/08/2025,10:25 AM, IDLI VADA ,1,Rs35,card,33.7,486,Regular
+2025/08/08,12.55, COLD COFFEE ,1,Rs45,UPI,34.1,495,Regular
+08/08/2025,08.00, IDLI VADA ,5,Rs35,cash,33.0,477,Regular
+08/08/2025,12:45,cold coffee,1,45,gpay,,470,Regular
+2025/08/08,08.25, MASALA DOSA ,1,50,Debit Card,33.1,479,Regular
+2025/08/08,14.50,Veg Biryani,1,90,Card,33.7,488,Regular
+08-08-2025,14:20,Masala Dosa,2,Rs 50,card,32.3,495,Regular
+2025/08/08,18.25,Vada Pav,4,25,UPI,32.7,520,Regular
+08-08-2025,08:25, POHA ,5,30,cash,34.1,495,Regular
+08/08/2025,10.30,Poha,2,Rs30,debit card,31.8,491,Regular
+2025/08/08,08:50 AM,Chai,3,Rs15,card,32.4,-,Regular
+08-08-2025,11.20,Paneer Roll,2,65,Cash,33.9,525,Regular
+08/08/2025,17:50,Paneer Roll,5,65,upi,33.3,500,Regular
+09-08-2025,10:45 AM,Poha,5,Rs 30,debit card,26.9,387,Regular
+09/08/2025,09.50, MASALA DOSA ,5,50,Cash,27.6,419,Regular
+09/08/2025,13.10, VEG BIRYANI ,2,90,debit card,26.7,369,Regular
+09/08/2025,12:45,chai,5,15,debit card,N/A,402,Regular
+09-08-2025,11.35,Coffee,3,20,gpay,25.2,391,Regular
+09/08/2025,13.55,Paneer Roll,3,Rs65,cash,26.3,376,Regular
+09-08-2025,09.45,chai,2,15,cash,27.7,417,Regular
+2025/08/09,09:40 AM,Chai,2,Rs15,Cash,27.3,379,Regular
+2025/08/09,01:55 PM,Paneer Roll,3,Rs 65,Card,26.0,385,Regular
+2025/08/09,10:50,coffee,1,20,cash,27.0,393,Regular
+09-08-2025,08:55 AM,Poha,5,30,debit card,25.4,408,Regular
+2025/08/09,10.40,Chai,3,Rs15,Debit Card,26.1,418,Regular
+09/08/2025,09:20,Coffee,1,20,Cash,25.4,363,Regular
+10-08-2025,14.55, VEG BIRYANI ,5,90,GPay,23.6,429,Regular
+10/08/2025,08.35, COFFEE ,3,20,upi,24.3,404,Regular
+10/08/2025,17.20,coffee,4,20,GPay,23.3,411,Regular
+2025/08/10,04:20 PM, SAMOSA ,1,20,UPI,23.5,446,Regular
+10-08-2025,10:55 AM,coffee,1,20,Card,24.9,436,Regular
+10-08-2025,04:30 PM,Coffee,4,20,cash,25.5,423,Regular
+10/08/2025,16:30,Vada Pav,1,25,debit card,25.5,387,Regular
+2025/08/10,09:20 AM,Chai,5,15,card,23.7,408,Regular
+2025/08/10,12:00, COFFEE ,3,20,GPay,25.4,419,Regular
+10-08-2025,12.10, COLD COFFEE ,2,Rs 45,upi,23.9,N/A,Regular
+10/08/2025,08:35 AM,poha,5,30,CASH,25.5,401,Regular
+10/08/2025,14:55, CHAI ,5,15,card,24.8,437,Regular
+2025/08/11,03:00 PM,Chai,2,Rs15,Card,29.8,597,Regular
+11-08-2025,11.35,Veg Biryani,4,90,GPay,-,597,Regular
+2025/08/11,08.40,Masala Dosa,1,50,GPay,29.9,606,Regular
+11-08-2025,14:35, COLD COFFEE ,5,Rs 45,cash,30.6,574,Regular
+11-08-2025,18.50,Coffee,5,20,GPay,31.9,562,Regular
+11/08/2025,11.15,veg biryani,5,Rs 90,cash,31.5,574,Regular
+2025/08/11,09:15, COFFEE ,5,20,cash,32.2,586,Regular
+2025/08/11,12:50 PM, COFFEE ,4,Rs 20,CASH,30.5,604,Regular
+11/08/2025,08:40 AM,chai,2,15,UPI,32.1,568,Regular
+2025/08/11,10:05 AM,Chai,1,15,debit card,?,572,Regular
+12-08-2025,13.20,masala dosa,5,Rs50,gpay,30.8,1598,College Fest / Event
+12-08-2025,18.35,Chai,6,Rs 15,upi,31.8,1593,College Fest / Event
+12/08/2025,14:00,Chai,4,Rs 15,upi,30.0,1554,College Fest / Event
+12-08-2025,13.20,Cold Coffee,12,45,Debit Card,30.7,1596,College Fest / Event
+2025/08/12,15:05,coffee,2,20,Debit Card,29.2,1563,College Fest / Event
+12-08-2025,14:50,cold coffee,10,Rs45,CASH,29.2,1583,College Fest / Event
+2025/08/12,08:40 AM,idli vada,11,35,upi,30.2,1576,College Fest / Event
+12/08/2025,08.50,masala dosa,8,50,Cash,31.5,1561,College Fest / Event
+2025/08/12,15:15,Vada Pav,11,Rs25,gpay,31.6,1542,College Fest / Event
+12/08/2025,08:45,Idli Vada,8,35,CASH,31.0,1564,College Fest / Event
+2025/08/12,15.40,Coffee,2,Rs 20,gpay,30.8,1578,College Fest / Event
+12/08/2025,09.35,chai,10,15,UPI,30.9,1585,College Fest / Event
+12-08-2025,10:50,Idli Vada,7,Rs35,Card,29.5,1567,College Fest / Event
+12-08-2025,11:00 AM, MASALA DOSA ,3,50,upi,31.3,1575,College Fest / Event
+2025/08/12,12:50 PM,cold coffee,6,45,upi,30.3,1544,College Fest / Event
+2025/08/12,06:45 PM,chai,3,Rs 15,gpay,31.5,1595,College Fest / Event
+12-08-2025,12:20,Paneer Roll,5,65,GPay,30.9,1590,College Fest / Event
+12/08/2025,09:25,Masala Dosa,5,50,Cash,30.4,1568,College Fest / Event
+12/08/2025,18:50,cold coffee,6,Rs 45,Card,29.4,1570,College Fest / Event
+12/08/2025,14.40,Masala Dosa,7,50,cash,29.9,1550,College Fest / Event
+12/08/2025,02:25 PM,cold coffee,3,Rs 45,Debit Card,30.8,1565,College Fest / Event
+13-08-2025,08.35, MASALA DOSA ,1,Rs 50,Cash,30.6,621,Regular
+2025/08/13,14.25, MASALA DOSA ,1,Rs 50,CASH,31.6,638,Regular
+2025/08/13,13:40,Cold Coffee,2,45,debit card,30.5,647,Regular
+13-08-2025,11.55,veg biryani,1,90,Debit Card,29.7,622,Regular
+2025/08/13,09:45,Chai,3,15,CASH,31.6,628,Regular
+2025/08/13,08:20 AM,masala dosa,2,50,CASH,29.9,635,Regular
+13-08-2025,14.20,veg biryani,4,90,Debit Card,30.4,632,Regular
+2025/08/13,14.35,veg biryani,1,90,card,30.2,627,Regular
+13-08-2025,11:45, MASALA DOSA ,5,50,Debit Card,30.9,597,Regular
+13-08-2025,17:00, COLD COFFEE ,1,45,GPay,31.0,636,Regular
+13-08-2025,08:15,Idli Vada,5,35,Debit Card,30.2,645,Regular
+14/08/2025,17:50,Vada Pav,2,Rs 25,Debit Card,25.9,374,Regular
+14/08/2025,02:05 PM,Coffee,1,20,Cash,25.4,393,Regular
+14/08/2025,06:50 PM,Coffee,1,20,debit card,25.0,373,Regular
+14-08-2025,05:50 PM,samosa,4,Rs 20,Debit Card,26.8,382,Regular
+2025/08/14,09:05 AM, POHA ,3,30,Cash,26.1,365,Regular
+14/08/2025,09:05,Idli Vada,5,Rs35,Cash,25.2,342,Regular
+14/08/2025,15.05, PANEER ROLL ,3,Rs 65,debit card,26.8,371,Regular
+14-08-2025,14:25,coffee,2,20,GPay,24.5,384,Regular
+14/08/2025,08:15,Poha,2,30,debit card,26.4,357,Regular
+14/08/2025,02:20 PM,coffee,2,Rs20,GPay,26.7,397,Regular
+2025/08/14,18.25,Chai,4,15,Card,?,398,Regular
+14/08/2025,10.40, CHAI ,4,Rs 15,CASH,24.9,351,Regular
+14-08-2025,14.45,Coffee,1,20,UPI,26.6,377,Regular
+03-08-2025,10:15,Samosa,150,20,Cash,28.5,450,Typo: extra zero
+2025/08/09,13.30,Chai,45,Rs 15,UPI,27.0,510,Wrong qty entered
+14-08-2025,16:40,Vada Pav,120,25,gpay,29.2,480,Duplicate/typo
+01/08/2025,11:15 AM,Chai,3,Rs 15,UPI,24.3,664,Regular
+2025/08/02,10.10,coffee,3,Rs20,upi,26.8,N/A,Regular
+2025/08/04,09:05, MASALA DOSA ,1,50,GPay,29.5,383,Regular
+07-08-2025,16:05, VADA PAV ,2,25,Debit Card,28.2,632,Regular
